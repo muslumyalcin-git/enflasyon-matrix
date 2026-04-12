@@ -1,1 +1,65 @@
 index.html güncellendi.
+Enflasyon haksızlığına karşı,  adaletli bir çözüm arayışı:
+
+Enflasyon Matrix ile Enflasyon Tazminatı
+
+Enflasyon Tazminatına neden ihtiyaç var; Ekonomi, bizim için sadece rakamlardan ve grafiklerden ibaret değil; bir insanın emeğinin, bir diğerinin hakkıyla buluştuğu ahlaki bir zemindir. Ancak yüksek enflasyonun yıllarca hüküm sürdüğü bir ülkede, paranın üzerindeki "nominal" rakamlar sabit kalırken, o rakamların temsil ettiği satın alma gücü günden güne sessizce aşınmaktadır. Öte yandan, özellikle TÜİK’in son 5-6 yılda açıkladığı enflasyon oranlarına karşı da halkımızın önemli bir kısmında ciddi bir güvensizlik oluşmaya başlamıştır. Dolayısıyla ekonomik sisteme ve açıklanan rakamlara güvenin zayıfladığı ortamlarda, doğal olarak kendimizi korumak için alternatif arayışlara giriyoruz. Döviz, altın ve faiz gibi yollarla enflasyonun yıkıcı etkisinden kaçmaya çalışıyoruz.
+
+Ancak; döviz, altın ve faiz gibi araçlar zaman zaman dalgalandıkları veya baskı altında kalabildikleri için her zaman  gerçek piyasa değerleri ile aynı oranda artıp azalmamakta dolayısıyla çoğu zaman haksızlığa sebep olmaktadırlar. Halbuki insanların ihtiyaçları sonsuz hayat devam ediyor, her gün bir şeyler alıyoruz, satıyoruz, borç alıyoruz veriyoruz, kiralıyoruz, maaş alıyoruz veriyoruz.  Bu alışverişleri yaparken kimse aldatılmak istemiyor, kimse kimsenin hakkını bilerek yemek istemiyor veya hakkını yedirmek istemiyor. Ama enflasyonun yüksek olduğu bir ortamda her gün elimizdeki paranın değeri düşüyor. İşte bize bu değerin ne kadar düştüğünü günlük gösteren herkesin güvendiği objektif şeffaf bir kaynak, bir ölçü aleti, cep telefonu gibi elimizde olabilir. Evet, keşke TÜİK, Merkez Bankası, İTO gibi kurumların açıkladığı rakamlara yüzde yüz güvenebilsek. Umarız en kısa zamanda bu kurumların açıkladıklarına tereddütsüz güveniriz. Ancak bu da yetmiyor. Borsa endeksleri gibi günlük açıklanacak  bu rakamların Devletimizin uygulamaya koyacağı mevzuatlarla desteklenerek enflasyon tazminatı olarak bireylerin ve kurumların ticari ilişkilerinde uygulanmasına imkan verilmesi gerekir. Yani zorunlu olmalı demiyorum. Alternatif çözüm önerisi olarak hayata geçirilmeli diyorum. Tıpkı faizsiz bankacılık gibi.  İsteyen faizli, gecikme zamlı dövize altına endeksli borçlanır, isteyen enflasyon tazminatı ile borçlanır veya borç verir. Aradaki temel fark; Birinde vade sonunda ödenecek faiz veya gecikme zammı önceden bellidir, diğerinde vade sonunda enflasyon tazminatı olarak hesaplanır ve ödenir, kimsenin kimseye hakkı geçmez.
+
+İşte yukarıdaki gerekçelerle  enflasyonist ortamda adaletli alışveriş hayaliyle yapay zeka desteğiyle geliştirdiğim dijital çözümü sizlerle paylaşmak istiyorum: Enflasyon Matrix ile Enflasyon Tazminatı.
+
+Enflasyon Matrix ne işe yarayacak?
+
+Enflasyon Tazminatı güzel fikir ama  tazminat rakamı hesaplanırken hangi enflasyon rakamının uygulanacağına kim nasıl karar verecek? İşte Enflasyon Matrix  uygulaması düşüncesi de burada ortaya çıktı. Mademki TÜİK’in açıkladığı enflasyon rakamlarına yüzde yüz güvenemiyoruz, İTO ve ENAG’ın açıkladığı enflasyon rakamlarını da aynı uygulama içinde yan yana görelim, karşılaştıralım, hatta bunların ortalamasını hesaplayarak da ortalama enflasyon rakamını bulalım. Hatta, halkımızın çoğunun maaşlarına TÜİK’in açıkladığı oranlarla zam aldığı göz önüne alındığında ortalama hesaplarken bir ortalamada TÜİK oranına 2 kat ağırlık vererek TÜİK ağırlıklı alternatif bir enflasyon oranı da hesaplayabilelim. Enflasyon Matrix’i tam da bu noktada; tek bir veri kaynağına mahkûm kalmanın yaratabileceği hak kayıplarını ve güvensizliği en aza indirmek için üretildi. Sistem; farklı kaynaklardan gelen verileri aynı paydada buluşturup ortalamasını alarak, hem borçlu hem de alacaklı için en adaletli "orta noktayı" bulmayı hedefliyor. Özetle enflasyon matrix cep telefonundan veya bilgisayarımızdan ulaşabileceğimiz bir hesap makinesi, kimin kimle ne alışverişi varsa iki tarih aralığındaki zaman diliminde ne kadar enflasyon olmuş anında bir iki tıklamayla ulaşmayı sağlıyor. Yeterki amacımız kimsenin hakkını yemeden adaletli alışveriş olsun. Enflasyon Matrix denemek için lütfen tıklayın...  https://muslumyalcin-git.github.io/enflasyon-matrix/    enflasyon-matrix
+
+
+  
+
+Enflasyon ve Kul Hakkı Meselesi;
+
+Faiz ne kadar haramsa, enflasyonist ortamda borcu tam değerinde ödememek de haram değil mi?  Bu noktada inanç dünyamızın otoritelerine de bir çağrıda bulunmak istiyoruz: Dinimize göre faiz ne kadar büyük bir haramsa, enflasyonist bir ortamda alacaklının hakkını gerçek satın alma değeriyle teslim etmemek de o derece büyük bir haksızlık ve kul hakkı ihlalidir. Bu mağduriyeti yaşayan bazen bankada parası eriyen bir vatandaş, bazen sattığı malın bedelini zamanında alamayan bir esnaf, bazen bizden borç alan bir kardeşimiz, bazen maaşına zam bekleyen bir çalışan, bazen de evinin kirasıyla geçinen bir ev sahibi olabilir. Adalet, borcun sadece enflasyona uğrayan paranın üzerinde yazan miktarı olarak değil, satın alma değeri olarak iadesini gerektirir. Dolayısıyla dini otoritelerin de bu konuda dinen günaha girmek istemeyen kul hakkı yemek istemeyen tüm müslüman vatandaşlarımızı uyaran ve çözüm yolları gösteren fetvalar, uyarılar açıklaması gerektiğini düşünüyorum. Keza, daha önce 17.01.2020 tarihinde yine bu blog sayfamda yayınladığım ”FAİZİN TANIMI, DİYANETİN CEVABI, BİZİM ÇÖZÜM ÖNERİMİZ. ENFLASYONİST ORTAMDA KUL HAKKI YEMEDEN BORÇ ALIP VEREBİLMENİN YOLU...” başlıklı yazımda da bu konuyu daha önce gündeme getirmiş ve Merkez Bankasının günlük enflasyon hesap makinesini önermiştim. Ancak, bu önerim de özellikle son 5-6 yılda TÜİK ve Merkez Bankası tarafından  açıklanan enflasyon rakamlarına olan güvenin azalmasıyla uygulama kabiliyetini kaybetti.   https://muslumyalcin.blogspot.com/2020/01/faizin-tanimi-diyanetin-cevabi-bizim.html
+
+Enflasyon Matrix ile Enflasyon Tazminatı  nerelerde kullanılabilir?
+
+    Cebimizdeki enflasyon hesap makinesi; 2003 yılından bu yana yani yaklaşık 23 yıllık geçmişte herhangi bir eşya, emlak veya otomobil satın almak için ödediklerimiz veya  borçlandığımız ya da borç verdiğimiz Türk Lirası tutarları bugün kaç Türk Lirası ediyor, bir tıklamada cep telefonumuzdan veya bilgisayarımızdan öğrenebiliriz.
+    Bireysel Borçlanmalar; Bir arkadaşımıza rahatlıkla Türk Lirası ile borç verebilmeliyiz, döviz veya altın riskine girmeden, faize bulaşmadan, borç aldığımız dostlarımızın hakkını yemeden ödeme tarihinde kaç gün geçmişse o kadar günlük enflasyon tazminatı ile birlikte borcumuzu ödeyebiliriz.  
+    Vadeli veya taksitli alışverişler: Esnafın veya şirketlerin vadeli sattıkları ürünlerin, evlerin, arabaların taksitleri ödenirken o tarihteki enflasyon oranı kadar tazminat ödenebilir. Bankalardan da ev, araba veya tüketici kredisi çekilirken faizle değil enflasyon tazminatı ve banka komisyonu veya masrafı ile kredi çekilebilir.
+    Her türlü Maaşlar, ücretler: İşçi, memur, emekli ve emeği karşılığında ücret alan herkesin aldığı maaşlar ve ücretler 6 ayda bir (Hatta, enflasyon oranları yıllık yüzde 30 gibi rakamları geçerse  3 ayda bir) enflasyon tazminatı ile güncellenmelidir. Bakın zam yapılmalı demiyorum. Çünkü buna zam denmez, bu sadece enflasyonda eriyen kısmın yerine konulması yani tazminat ödenmesidir. Çünkü bizim inancımıza göre emek verenin hakkı  alın teri kurumadan ödenir. Peki maaşlara zam olmayacak mı? Tabiki olacak enflasyon tazminatlarından ayrı olarak her yıl açıklanan milli gelir artış oranı kadar da maaşlara zam yapılması tabiki adaletin gereği.
+    Konut, işyeri, vb. kiralamalar; Kiralar Enflasyon matrixinde ortaya çıkan enflasyon oranı kadar her yıl veya yıl bile beklenmeden 3 veya 6 ayda bir gerçekleşen enflasyon oranı kadar güncellenebilir. Böylece ne kadar zam yapalım tartışmaları ve davalar sona erer.  Çünkü enflasyon olmayan ülkelerde örneğin kirası 1.000 Euro olan bir evin kirası 20 yıl 1.000 Euro olarak kalıyor, Kimse zam istemiyor, çünkü enflasyon yok. Enflasyon yok olursa enflasyon matrixinde de zam yapılacak bir rakam ortaya çıkmaz.
+    Kamu Borçları ve Alacakları: Devlete veya kamu kurumlarına olan vergi, ceza, harç vb borçlar zamanında ödenmezse gecikme zammı veya faizi yerine enflasyon tazminatı alınabilir. Keza; Devletin veya kamu kurumlarının ödemesi gereken yatırım ve ihale giderleri gibi zamanında ödenmeyen her bütçe harcaması için de hak edenlere enflasyon tazminatı ödenmelidir.
+    Mahkeme konusu alacaklar borçlar;  Mahkeme sonucu oluşan tüm tazminatlar, borçlar, alacaklar olay tarihi, hak ediş tarihi ne ise o tarihten itibaren ödendiği tarihe kadar enflasyon tazminatı hesaplanarak ödenir. Mahkeme sadece alacağın borcun hangi tarih esas alınarak hangi miktar olduğuna karar verir. Gerisi o tarih ile ödeme tarihi arasındaki enflasyon tazminatı ilave edilerek  ödenir.
+    Bankalardaki vadesiz TL hesaplarına enflasyon tazminatı; Enflasyonda parası erimesin diye parasını faize yatırmak istemeyip altına dövize yatıran vatandaşların bu paralarını bankalara yatırmaları teşvik edilmeli, tabiri caizse yastık altına gömülen bu paralar ekonomiye kazandırılmalıdır. Ancak, vadesiz TL mevduat hesaplarında tutulan paralar için o para kaç gün o hesapta tutulmuşsa o günlerdeki enflasyon oranı kadar enflasyon tazminatı ödenmelidir. Böylece hem faiz hassasiyeti olan vatandaşların bankalara para yatırması teşvik edilmiş olur hem de hakları yenmemiş olur.
+    Örnekler çoğaltılabilir...
+
+Enflasyon Tazminatını kimler istemez.
+
+Yukarıda anlatmaya çalıştığım gibi, enflasyon tazminatı aslında enflasyonu bitirecek bir çözüm olduğu için enflasyondan beslenen sektörler doğal olarak enflasyonun bitmesini de istemezler. Enflasyondan beslenen sektörler kimler sorusuna birkaç örnek verelim;
+
+1-     Devletler; Bütçe açıklarını açıktan para basarak kapatan devletler enflasyona sebep olur. Dolayısıyla enflasyon devlet için bütçe açıklarını kapatan gizli bir vergiye dönüşür. Yapısal sorunlar çözülmeden bütçe açıkları kapanmaz, dolayısıyla enflasyon devletin gizli bir kozu olmaya devam eder.  
+
+2-     Bankalar; Enflasyon ne kadar yüksek olursa bankaların aldığı kredi faizleri de o kadar yüksek oluyor. Keza enflasyon yüksek olunca mevduatlara verdikleri faiz oranları kredilerden aldıkları faiz oranları arasındaki makas da arttığı için bankaların kazançları enflasyonist ortamlarda katbekat artıyor.
+
+3-     Borçlular; Başta devlet olmak üzere, kurumlara, bankalara, şirketlere uzun vadeli borcu olanlar. Hele hele faizsiz veya düşük faizli borcu olanlar doğal olarak enflasyon taraftarı oluyor....
+
+ 
+
+Asıl Hedefimiz: Enflasyon Tazminatı ile Enflasyonu Bitirmek.
+
+Enflasyon Matrix sadece bir araçtır; asıl hedefimiz "Enflasyon Tazminatı" kavramının hayata geçirilmesidir. Eğer vatandaşımız, parasının reel değerini faiz veya döviz sarmalına girmeden enflasyon tazminatı ile koruyabilirse  ekonomide gerçek adaletli ortama ulaşmış olacağız. Böylece kimse kimsenin hakkını yememiş olacaktır. Keza, enflasyon tazminatı doğru hesaplanarak herkese ödenirse, maaşıma zam, ücretime zam, kirama zam, hizmetime zam, gibi hak arayan sesleri duymak zorunda kalmayacağız. Çünkü zaten otomatik olarak enflasyon tazminatı ile bu rakamlar güncellenebilecek. Dolayısıyla, mahkemelerde, meclislerde medyada gereksiz birçok tartışma bitecek. Daha da önemlisi enflasyon tazminatı samimi olarak uygulanırsa zam sesleri ile zam yarışları da biteceğinden, enflasyon da sahiden düşmeye başlayacaktır.
+
+ Enflasyon matrix ile enflasyon tazminatı veya benzer bir uygulama şeffaf ve objektif bir şekilde uygulandığı zaman Devletin harcamaları da daha kolay takip edilebilecek ve bütçe açıkları azalarak enflasyon oranları sıfır seviyesine yaklaşmaya başlayacaktır. Tabiki enflasyon matrix ile enflasyon tazminatı da aslında bir ara çözüm. Umarız ülkemizdeki enflasyon oranları birçok ülkede olduğu gibi yüzde 3’ün altına inerse enflasyon tazminatına da çok gerek kalmayacaktır. Ama yine de sistemde enflasyon tazminatı samimi ve objektif olarak uygulanmaya devam ederse, enflasyondan beslenmek isteyenlere fırsat verilmemiş olur.
+
+Sonuç: Enflasyon Matrix ile Enflasyon Tazminatı, devasa bir ekonomik soruna getirilmiş mucizevi bir çözüm iddiasında değildir. Bu çalışma, yüksek enflasyonun yarattığı hak kayıplarına karşı amatörce  geliştirdiğimiz samimi bir dijital yamadır. Gerek devletimizin kurumları gerekse de özel sektördeki birçok kurumsal yapı enflasyon matrix ve enflasyon tazminatının çok daha gelişmiş  örneklerini çok kolay yapabilirler.  Yeterki  alışverişte hakkımızdan  fazlasını istemeyelim, hakkımızı yiyenlere de elimizdeki enflasyon matrix gibi hesap makineleri ile hakkımızı hatırlatalım. Ekonomide adaleti samimi olarak isteyelim. Ekonomide adalet varsa enflasyon biter. Selamlar saygılar
+
+İstanbul; 12 Nisan 2026                       
+
+                                                                                              Müslüm YALÇIN
+
+ 
+
+Enflasyon Matrix denemek için lütfen tıklayın... 
+
+ https://muslumyalcin-git.github.io/enflasyon-matrix/  
+
+ https://muslumyalcin.blogspot.com/2026/04/enflasyon-hakszlgna-kars-adaletli-bir.html
